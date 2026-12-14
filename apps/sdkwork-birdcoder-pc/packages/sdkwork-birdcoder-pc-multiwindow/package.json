@@ -19,13 +19,15 @@
     "@sdkwork/birdcoder-pc-ui": "workspace:*",
     "@sdkwork/birdcoder-pc-ui-shell": "workspace:*",
     "lucide-react": "catalog:",
-    "react": "catalog:",
-    "react-dom": "catalog:",
     "react-i18next": "catalog:"
   },
   "devDependencies": {
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
     "typescript": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "catalog:",
+    "react-dom": "catalog:"
   }
 }

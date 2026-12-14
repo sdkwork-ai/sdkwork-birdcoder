@@ -23,8 +23,6 @@
     "@sdkwork/utils": "workspace:*",
     "html-parse-stringify": "catalog:",
     "lucide-react": "catalog:",
-    "react": "catalog:",
-    "react-dom": "catalog:",
     "react-i18next": "catalog:",
     "use-sync-external-store": "catalog:"
   },
@@ -49,5 +47,9 @@
   },
   "scripts": {
     "test": "vitest run"
+  },
+  "peerDependencies": {
+    "react": "catalog:",
+    "react-dom": "catalog:"
   }
 }

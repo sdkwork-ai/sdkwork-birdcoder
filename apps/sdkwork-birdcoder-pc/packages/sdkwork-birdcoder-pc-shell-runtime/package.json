@@ -10,8 +10,7 @@
     "@sdkwork/birdcoder-pc-contracts-commons": "workspace:*",
     "@sdkwork/birdcoder-pc-ui-shell": "workspace:*",
     "@sdkwork/birdcoder-pc-workbench-state": "workspace:*",
-    "@sdkwork/birdcoder-pc-workbench-storage": "workspace:*",
-    "react": "catalog:"
+    "@sdkwork/birdcoder-pc-workbench-storage": "workspace:*"
   },
   "devDependencies": {
     "@types/react": "catalog:",
@@ -39,5 +38,8 @@
       "types": "./src/application/bootstrap/bootstrapServerApiReady.ts"
     }
   },
-  "scripts": {}
+  "scripts": {},
+  "peerDependencies": {
+    "react": "catalog:"
+  }
 }
