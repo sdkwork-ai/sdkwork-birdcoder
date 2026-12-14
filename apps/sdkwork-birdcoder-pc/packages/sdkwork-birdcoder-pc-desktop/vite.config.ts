@@ -44,7 +44,7 @@ export default defineConfig(({ mode }) => {
       },
     },
     resolve: {
-      dedupe: [...desktopDedupePackages],
+      dedupe: [...desktopDedupePackages, 'react', 'react-dom'],
       alias: createBirdcoderWorkspaceAliasEntries(__dirname),
     },
     server: {

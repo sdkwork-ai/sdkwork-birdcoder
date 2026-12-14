@@ -63,7 +63,7 @@ export default defineConfig(({ command, mode }) => {
         { find: '@', replacement: path.resolve(__dirname, './src') },
         ...createBirdcoderWorkspaceAliasEntries(rootHostAppRootDir),
       ],
-      dedupe: [...BIRDCODER_VITE_DEDUPE_PACKAGES],
+      dedupe: [...BIRDCODER_VITE_DEDUPE_PACKAGES, 'react', 'react-dom'],
     },
     server: {
       ...resolveBirdcoderViteDevServer(env),

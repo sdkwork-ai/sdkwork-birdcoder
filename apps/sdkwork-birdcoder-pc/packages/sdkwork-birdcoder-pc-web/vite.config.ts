@@ -1051,7 +1051,7 @@ export default defineConfig(({ command, mode }) => {
       },
     },
     resolve: {
-      dedupe: [...BIRDCODER_VITE_DEDUPE_PACKAGES],
+      dedupe: [...BIRDCODER_VITE_DEDUPE_PACKAGES, 'react', 'react-dom'],
       alias: createBirdcoderWorkspaceAliasEntries(__dirname),
     },
     server: {
