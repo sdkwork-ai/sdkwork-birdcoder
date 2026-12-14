@@ -269,3 +269,6 @@ catalog:
   vfile: ^6.0.3
   vfile-message: ^4.0.3
   yaml: ^2.4.2
+overrides:
+  react: 19.3.1
+  react-dom: 19.3.1
