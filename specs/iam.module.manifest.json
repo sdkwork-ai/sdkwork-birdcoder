@@ -15,7 +15,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "birdcoder.birdcoder_system_descriptor"
       },
       {
         "code": "birdcoder.system-health.read",
@@ -24,7 +25,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "birdcoder.birdcoder_system_health"
       },
       {
         "code": "birdcoder.system-routes.read",
@@ -33,7 +35,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "birdcoder.birdcoder_system_routes"
       },
       {
         "code": "birdcoder.system-runtime.read",
@@ -42,11 +45,50 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "birdcoder.birdcoder_system_runtime"
       }
     ],
     "openapiAuthorities": [
       "sdks/sdkwork-birdcoder-app-sdk/openapi/sdkwork-birdcoder-app-api.openapi.json"
+    ],
+    "groups": [
+      {
+        "code": "birdcoder.birdcoder_system_descriptor",
+        "name": "System Descriptor",
+        "description": "Permission bundle owned by birdcoder for system-descriptor",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "birdcoder.birdcoder_system_health",
+        "name": "System Health",
+        "description": "Permission bundle owned by birdcoder for system-health",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "birdcoder.birdcoder_system_routes",
+        "name": "System Routes",
+        "description": "Permission bundle owned by birdcoder for system-routes",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "birdcoder.birdcoder_system_runtime",
+        "name": "System Runtime",
+        "description": "Permission bundle owned by birdcoder for system-runtime",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      }
     ]
   },
   "roles": {
