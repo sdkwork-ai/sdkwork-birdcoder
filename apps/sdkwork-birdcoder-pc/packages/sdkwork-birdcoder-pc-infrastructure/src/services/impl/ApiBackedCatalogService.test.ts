@@ -14,7 +14,7 @@ function createService({
     connectorList,
     service: new ApiBackedCatalogService({
       agentsClient: { ai: { agents: { list: agentList } } } as unknown as AgentsAppSdkClient,
-      mcpClient: { mcp: { listServers: connectorList } } as unknown as McpAppSdkClient,
+      mcpClient: { mcp: { servers: { list: connectorList } } } as unknown as McpAppSdkClient,
       skillsClient: { skills: { marketplace: { list: skillList } } } as unknown as SdkworkSkillsAppClient,
       localPluginRuntime: { discover: vi.fn() },
     }),

@@ -362,7 +362,7 @@ export class ApiBackedCatalogService implements ICatalogService {
     signal?.throwIfAborted();
     const boundedPage = normalizePage(page);
     const boundedPageSize = normalizePageSize(pageSize);
-    const result = await this.mcpClient.mcp.listServers({
+    const result = await this.mcpClient.mcp.servers.list({
       page: boundedPage,
       pageSize: boundedPageSize,
       q: query?.trim() || undefined,
