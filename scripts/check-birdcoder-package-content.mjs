@@ -33,6 +33,7 @@ import process from 'node:process';
 import { fileURLToPath } from 'node:url';
 
 import {
+  CORE_DATABASE_MODULES,
   EDGE_BINARY_BASENAME,
 } from './plan-birdcoder-install-packages.mjs';
 
@@ -88,9 +89,11 @@ const REQUIRED_ENTRIES = [
   `bin/${EDGE_BINARY_BASENAME}`,
   'portal/dist/index.html',
   'agent.app.config.json',
-  'database-modules/sdkwork-iam/database/database.manifest.json',
-  'database-modules/sdkwork-agents/database/database.manifest.json',
-  'database-modules/sdkwork-models/database/database.manifest.json',
+  ...Array.from(new Set(CORE_DATABASE_MODULES.map((module) => module.repo)))
+    .flatMap((repo) => [
+      `database-modules/${repo}/database/database.manifest.json`,
+      `database-modules/${repo}/etc/oem/oem.catalog.json`,
+    ]),
   'container/entrypoint',
   'container/Containerfile',
   'container/metadata.json',

@@ -208,22 +208,34 @@ export function createInstallPackagePlan({
     ],
     // Federated database modules installed under <install root>/database-modules
     // (sdkwork-database-spi packaged module root resolution).
-    databaseModules: CORE_DATABASE_MODULES.flatMap((module) => [
-      {
-        archivePath: `database-modules/${module.repo}/database`,
-        sourcePath: path.join(workspaceRootDir, '..', module.repo, 'database'),
-        envKey: module.envKey,
-        required: true,
-      },
-      // Extra module trees consumed under the app root (e.g. the IAM module
-      // registry at <app root>/iam/registry).
-      ...(module.extraPaths ?? []).map((extra) => ({
-        archivePath: `database-modules/${module.repo}/${extra}`,
-        sourcePath: path.join(workspaceRootDir, '..', module.repo, extra),
-        envKey: module.envKey,
-        required: true,
-      })),
-    ]),
+    databaseModules: CORE_DATABASE_MODULES.flatMap((module) => {
+      const moduleRoot = path.join(workspaceRootDir, '..', module.repo);
+      const extraPaths = [...(module.extraPaths ?? [])];
+      // Ship the repository OEM catalog beside database/ so packaged runtime
+      // seeding resolves the same OEM binding and seed set as source.
+      if (
+        existsSync(path.join(moduleRoot, 'etc', 'oem'))
+        && !extraPaths.includes('etc/oem')
+      ) {
+        extraPaths.push('etc/oem');
+      }
+      return [
+        {
+          archivePath: `database-modules/${module.repo}/database`,
+          sourcePath: path.join(moduleRoot, 'database'),
+          envKey: module.envKey,
+          required: true,
+        },
+        // Extra module trees consumed under the app root (e.g. the IAM module
+        // registry at <app root>/iam/registry and etc/oem).
+        ...extraPaths.map((extra) => ({
+          archivePath: `database-modules/${module.repo}/${extra}`,
+          sourcePath: path.join(moduleRoot, extra),
+          envKey: module.envKey,
+          required: true,
+        })),
+      ];
+    }),
     // Models catalog (sdkwork-models.json + models/ + overlays/) installed
     // under <install root>/data/sdkwork-models, the bundled catalog fallback
     // (SDKWORK_MODELS_CATALOG_ROOT).

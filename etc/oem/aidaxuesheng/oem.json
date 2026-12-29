@@ -75,20 +75,20 @@
   },
   "surfaces": {
     "sdkwork-birdcoder-h5": {
-      "deployApplicationId": "390908423950045184",
-      "deployApplicationUuid": "6fe8a5e2-9445-4ff5-87ec-d0d90e4a324a"
+      "deployApplicationId": "396337611427287040",
+      "deployApplicationUuid": "7d2c72eb-40c2-456a-908f-268e46117089"
     },
     "sdkwork-birdcoder-pc": {
-      "deployApplicationId": "390908425569046528",
-      "deployApplicationUuid": "4de9f213-8996-4ec1-8b6a-8fba5e328623"
+      "deployApplicationId": "396337668595650560",
+      "deployApplicationUuid": "62030d53-d5f7-4bb5-9b17-146a517edced"
     },
     "sdkwork-birdcoder-flutter-mobile": {
-      "deployApplicationId": "390908422230380544",
-      "deployApplicationUuid": "b4f71621-562f-47a2-9b1f-2a6acfd82961"
+      "deployApplicationId": "396337309936521216",
+      "deployApplicationUuid": "15b2e65d-8efa-40de-a335-34093a99bce9"
     },
     "sdkwork-birdcoder-mini-program": {
-      "deployApplicationId": "390908423924879360",
-      "deployApplicationUuid": "2c6b7c31-ec49-4182-860e-bb1619de45d3"
+      "deployApplicationId": "396337664468455424",
+      "deployApplicationUuid": "5cf8c12d-15ec-44d0-aabb-13651ad5b295"
     }
   },
   "tokens": {
@@ -98,7 +98,7 @@
     "ownershipScope": "TENANT"
   },
   "repository": {
-    "deployApplicationId": "390908422238769153",
-    "deployApplicationUuid": "5ec259fd-5e14-49a6-9b1b-079f1a0b4afc"
+    "deployApplicationId": "396337309957492736",
+    "deployApplicationUuid": "7d34a6ca-90eb-4dc1-b780-7686cbc35182"
   }
 }
