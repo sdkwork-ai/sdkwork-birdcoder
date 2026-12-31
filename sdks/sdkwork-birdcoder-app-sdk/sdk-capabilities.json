@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:512426dec51701967e944420b6feb595db483a5b018a6e5723cfaff97496a8bb",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-birdcoder-app-sdk",
+  "sdkName": "sdkwork-birdcoder-app-sdk",
+  "title": "SDKWork BirdCoder App API SDK",
+  "sdkOwner": "sdkwork-birdcoder",
+  "apiAuthority": "sdkwork-birdcoder-app-api",
+  "apiPrefix": "/app/v3/api",
+  "surface": "app-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": "@sdkwork/birdcoder-app-sdk#createClient",
+  "packageName": "@sdkwork/birdcoder-app-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/birdcoder-app-sdk",
+      "transportPackageName": "sdkwork-birdcoder-app-sdk-generated-typescript",
+      "workspace": "sdkwork-birdcoder-app-sdk-typescript",
+      "generatedOutput": "sdkwork-birdcoder-app-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-birdcoder-app-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/birdcoder-app-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-birdcoder-app-sdk",
+      "transportPackageName": "sdkwork-birdcoder-app-sdk-generated-typescript",
+      "workspace": "sdkwork-birdcoder-app-sdk-rust",
+      "generatedOutput": "sdkwork-birdcoder-app-sdk-rust/generated/server-openapi",
+      "generatedReadme": "sdkwork-birdcoder-app-sdk-rust/generated/server-openapi/README.md",
+      "install": "cargo add sdkwork-birdcoder-app-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "system.descriptor",
+      "tag": "system",
+      "operations": [
+        {
+          "operationId": "descriptor.retrieve",
+          "callPath": "system.descriptor.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/system/descriptor",
+          "auth": "dual-token",
+          "summary": "Get BirdCoder application descriptor"
+        }
+      ]
+    },
+    {
+      "name": "system.health",
+      "tag": "system",
+      "operations": [
+        {
+          "operationId": "health.retrieve",
+          "callPath": "system.health.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/system/health",
+          "auth": "dual-token",
+          "summary": "Get BirdCoder application health"
+        }
+      ]
+    },
+    {
+      "name": "system.routes",
+      "tag": "system",
+      "operations": [
+        {
+          "operationId": "routes.list",
+          "callPath": "system.routes.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/system/routes",
+          "auth": "dual-token",
+          "summary": "List unified API routes"
+        }
+      ]
+    },
+    {
+      "name": "system.runtime",
+      "tag": "system",
+      "operations": [
+        {
+          "operationId": "runtime.retrieve",
+          "callPath": "system.runtime.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/system/runtime",
+          "auth": "dual-token",
+          "summary": "Get runtime metadata"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "workspace": "sdkwork-iam-app-sdk",
+      "role": "appbase-app-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-iam-app-api",
+      "apiPrefix": "/app/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/iam-app-sdk",
+        "rust": "sdkwork-iam-app-sdk"
+      }
+    },
+    {
+      "workspace": "sdkwork-drive-app-sdk",
+      "role": "drive-app-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-drive-app-api",
+      "apiPrefix": "/app/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/drive-app-sdk",
+        "rust": "sdkwork-drive-app-sdk-generated-rust"
+      }
+    },
+    {
+      "workspace": "sdkwork-messaging-app-sdk",
+      "role": "messaging-app-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-messaging-app-api",
+      "apiPrefix": "/app/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/messaging-app-sdk"
+      }
+    },
+    {
+      "workspace": "sdkwork-membership-app-sdk",
+      "role": "membership-app-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-membership-app-api",
+      "apiPrefix": "/app/v3/api/memberships",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/membership-app-sdk"
+      }
+    },
+    {
+      "workspace": "sdkwork-order-app-sdk",
+      "role": "order-app-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-order-app-api",
+      "apiPrefix": "/app/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/order-app-sdk"
+      }
+    },
+    {
+      "workspace": "sdkwork-skills-app-sdk",
+      "role": "skills-app-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-skills-app-api",
+      "apiPrefix": "/app/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/skills-app-sdk"
+      }
+    },
+    {
+      "workspace": "sdkwork-agents-app-sdk",
+      "role": "agents-app-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-agents-app-api",
+      "apiPrefix": "/app/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/agents-app-sdk"
+      }
+    },
+    {
+      "workspace": "sdkwork-prompts-app-sdk",
+      "role": "prompts-app-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-prompts-app-api",
+      "apiPrefix": "/app/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/prompts-app-sdk"
+      }
+    },
+    {
+      "workspace": "sdkwork-documents-app-sdk",
+      "role": "documents-app-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-documents-app-api",
+      "apiPrefix": "/app/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/documents-app-sdk"
+      }
+    }
+  ],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/birdcoder-app-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-birdcoder-app-sdk-typescript/generated/server-openapi/README.md",
+      "sdkwork-birdcoder-app-sdk-rust/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "node scripts/sync-birdcoder-sdk-openapi.mjs",
+      "pnpm check:sdk-family-standard",
+      "pnpm check:sdk-family-generated"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}
